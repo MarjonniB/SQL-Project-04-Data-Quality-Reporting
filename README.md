@@ -1,5 +1,6 @@
 # Northstar Retail — SQL Project 04: Data Quality & Reporting
 
+TEST
 A simulated Sales Operations analytics project demonstrating SQL set operators, string functions, date and time functions, and data reconciliation using SQL Server.
 
 **Status:** In progress — 0 of 10 tasks completed at initialization.
