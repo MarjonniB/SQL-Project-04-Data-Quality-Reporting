@@ -53,9 +53,11 @@ Sales
 FROM Sales.OrdersArchive;
 
 
+-- Solution: Use UNION to consolidate current and archived orders while removing identical rows.
+
 -- Validation
 -- UNION ALL records: 20
 -- UNION records: 17
--- Identical rows removed: 3 
--- Observations: Orders Archived had duplicates that were removed with UNION
+-- Identical rows removed: 3
+-- Observations: UNION removed 15% of the combined result rows because they were identical across all four selected columns.
 -- Acceptance criteria met: Yes
