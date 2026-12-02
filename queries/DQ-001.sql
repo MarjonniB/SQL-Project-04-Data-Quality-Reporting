@@ -29,7 +29,7 @@ FROM Sales.Orders
 UNION 
 
 SELECT 
-OrderID as OrdersArchive,
+OrderID,
 OrderDate,
 CustomerID,
 Sales
@@ -46,7 +46,7 @@ FROM Sales.Orders
 UNION ALL
 
 SELECT 
-OrderID as OrdersArchive,
+OrderID,
 OrderDate,
 CustomerID,
 Sales
